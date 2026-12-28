@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta de site: WASS | Vestidos de festa e de noiva por medida, no Porto</title>
+<meta name="description" content="Loja-atelier no Porto. Vestidos de festa e de noiva por medida, e roupa para todos os outros dias. Rua Calouste Gulbenkian, loja 13.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#b5652b">
+<meta property="og:title" content="Proposta de site para a WASS">
+<meta property="og:description" content="Tem uma festa? Abra o convite. Demonstração feita pela DC Digital.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dcosta325.github.io/wass-demo/">
+<meta property="og:image" content="https://dcosta325.github.io/wass-demo/img/partilha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_PT">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23b5652b'/%3E%3Cpath d='M7 10l5 13 4-11 4 11 5-13' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/pinyon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/tenor.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<p class="demo">Proposta de site da DC Digital para a WASS. Não é o site oficial.</p>
+
+<section class="hero" id="convite">
+  <div class="env" id="env">
+    <svg class="pocket" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0 50 60 0 100z" fill="#a95c25"/><path d="M100 0 50 60 100 100z" fill="#a45822"/>
+      <path d="M0 100 47 55q3-3 6 0L100 100z" fill="#b5652b"/>
+      <path d="M0 100 47 55q3-3 6 0L100 100" fill="none" stroke="#8d4818" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div class="flap">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100L52 61.5q-2 2.5-4 0z" fill="#bf6d31"/></svg>
+      <span class="logo">WASS</span>
+      <p class="script ask">Tem uma festa?</p>
+    </div>
+    <button class="open" id="open" type="button">
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+        <path d="M61 4c13-1 19 7 30 11 10 4 17 11 20 22 3 9 6 16 5 26-1 12-9 18-14 28-5 9-14 17-25 20-10 3-19 6-30 2-10-3-20-7-27-16C13 88 6 79 5 66c-1-11 4-19 7-29 3-11 12-17 22-23 9-5 17-9 27-10z" fill="#5a0f26"/>
+        <path d="M61 4c13-1 19 7 30 11 10 4 17 11 20 22" fill="none" stroke="#a04560" stroke-width="2.5" stroke-linecap="round" transform="translate(-1 4)"/>
+        <circle cx="60" cy="60" r="39" fill="#4a0b1e"/><circle cx="60" cy="61.5" r="38" fill="#641430"/>
+        <path d="M36 43l14 36 10-28 10 28 14-36" fill="none" stroke="#380715" stroke-width="4" transform="translate(0 -1.5)"/>
+        <path d="M36 43l14 36 10-28 10 28 14-36" fill="none" stroke="#a04560" stroke-width="2.5"/>
+      </svg>
+      <span>Abrir o convite</span>
+    </button>
+    <p class="what">Vestidos de festa e de noiva por medida, num atelier do Porto.</p>
+  </div>
+
+  <div class="inside" id="inside">
+    <header class="top">
+      <a class="logo" href="#convite" aria-label="WASS, início">WASS</a>
+      <nav aria-label="Principal"><a href="#atelier">Atelier</a><a href="#loja">Loja</a><a href="#visita">Visita</a></nav>
+    </header>
+
+    <form class="card" id="form">
+      <div class="words">
+        <h1 class="script" id="title" tabindex="-1">Falta o vestido.</h1>
+        <p class="hint">Complete o convite. O vestido desenha-se consigo.</p>
+        <div class="sentence">
+          Vou
+          <select name="ocasiao" aria-label="Ocasião">
+            <option value="casamento">a um casamento</option><option value="noiva">casar-me</option><option value="batizado">a um batizado</option><option value="comunhao">a uma comunhão</option><option value="festa">a uma festa</option>
+          </select>
+          no dia <input type="date" name="data" aria-label="Data da festa">
+          e imagino um vestido
+          <select name="comprimento" aria-label="Comprimento"><option>comprido</option><option>midi</option><option>curto</option></select>,
+          <select name="corte" aria-label="Corte"><option value="a">em linha A</option><option value="sereia">de corte sereia</option><option value="direito">de corte direito</option></select>,
+          com decote
+          <select name="decote" aria-label="Decote"><option value="v">em V</option><option value="barco">à barco</option><option value="quadrado">quadrado</option><option value="cai">cai-cai</option></select>
+          e
+          <select name="mangas" aria-label="Mangas"><option value="sem">sem mangas</option><option value="curtas">mangas curtas</option><option value="compridas">mangas compridas</option><option value="balao">mangas de balão</option></select>.
+        </div>
+        <fieldset class="colors"><legend>Cor: <span id="corNome">bordeaux</span></legend><div id="swatches"></div></fieldset>
+        <div class="reply">
+          <button class="btn" type="submit">Responder por WhatsApp</button>
+          <p id="count" aria-live="polite">Ainda sem data? Pode responder na mesma.</p>
+        </div>
+      </div>
+      <svg class="dress" id="dress" viewBox="0 0 400 640" role="img" aria-label="Desenho do vestido escolhido"></svg>
+    </form>
+  </div>
+</section>
+
+<main>
+<section class="atelier" id="atelier">
+  <img src="img/noiva.jpg" width="1080" height="515" alt="Noiva de costas, com vestido de decote aberto e mangas em balão" loading="lazy">
+  <div class="text">
+    <h2 class="script">Feito para uma só pessoa</h2>
+    <p>No nosso atelier fazemos vestidos de noiva e de convidada por medida. Traga um desenho, uma fotografia ou apenas a data. Começamos por aí.</p>
+    <p>Se preferir escolher já feito, temos na loja várias coleções de vestidos de festa.</p>
+    <a class="btn light" href="https://wa.me/351967420675?text=Ol%C3%A1%20WASS!%20Gostava%20de%20marcar%20uma%20visita%20ao%20atelier.">Marcar visita ao atelier</a>
+  </div>
+</section>
+
+<section class="loja" id="loja">
+  <div class="intro">
+    <h2 class="script">E para os dias sem festa</h2>
+    <p>Malhas, casacos, calças e vestidos da coleção outono/inverno 26/27, na mesma morada do atelier.</p>
+  </div>
+  <div class="stamps">
+    <figure class="s1"><div class="stamp"><img src="img/ziguezague.jpg" alt="Mulher sentada à mesa de um restaurante, com camisola em ziguezague e saia preta" loading="lazy"></div><figcaption>Camisola em ziguezague e saia comprida</figcaption></figure>
+    <figure class="s2"><div class="stamp"><img src="img/casaco.jpg" alt="Mulher a rir, com casaco castanho de botões" loading="lazy"></div><figcaption>Casaco castanho de botões</figcaption></figure>
+    <figure class="s3"><div class="stamp"><img src="img/vestido.jpg" alt="Vestido comprido estampado, com cinto" loading="lazy"></div><figcaption>Vestido estampado com cinto</figcaption></figure>
+    <figure class="s4"><div class="stamp"><img src="img/blusao.jpg" alt="Mulher na rua, com blusão de gola de pelo e calças em xadrez" loading="lazy"></div><figcaption>Blusão de gola felpuda e calças em xadrez</figcaption></figure>
+    <figure class="s5"><div class="stamp"><img src="img/lantejoulas.jpg" alt="Mulher com camisola verde e calças brilhantes" loading="lazy"></div><figcaption>Camisola verde e calças com brilho</figcaption></figure>
+  </div>
+  <p class="more">As novidades chegam primeiro ao <a href="https://www.instagram.com/wass.pt/">Instagram da WASS</a>.</p>
+</section>
+
+<section class="visita" id="visita">
+  <div class="mail">
+    <div class="post">
+      <svg class="mark" viewBox="0 0 300 160" aria-hidden="true">
+        <defs><path id="arc" d="M80 80m-53 0a53 53 0 1 1 106 0a53 53 0 1 1-106 0"/></defs>
+        <g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="80" cy="80" r="74"/><circle cx="80" cy="80" r="44"/><path d="M152 50q18-12 36 0t36 0 36 0 36 0M154 70q18-12 36 0t36 0 36 0 34 0M154 90q18-12 36 0t36 0 36 0 34 0M152 110q18-12 36 0t36 0 36 0 36 0"/></g>
+        <text fill="currentColor" font-size="15.5"><textPath href="#arc" textLength="325">Porto, loja-atelier WASS, Porto, </textPath></text>
+        <text id="markDay" x="80" y="78" text-anchor="middle" fill="currentColor" font-size="22"></text><text id="markYear" x="80" y="99" text-anchor="middle" fill="currentColor" font-size="16"></text>
+      </svg>
+      <div class="stamp"><img src="img/carro.jpg" alt="Sacos da WASS na bagageira de um carro clássico" loading="lazy"></div>
+    </div>
+    <address><span class="script">Atelier WASS</span>Rua Calouste Gulbenkian, loja 13<br>Porto</address>
+    <div class="hours">
+      <p id="now"></p>
+      <dl><div><dt>Segunda</dt><dd>15h às 19h</dd></div><div><dt>Terça a sábado</dt><dd>10h às 13h30<br>14h30 às 19h</dd></div><div><dt>Domingo</dt><dd>Fechado</dd></div></dl>
+    </div>
+    <div class="ways">
+      <a class="btn light" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Calouste+Gulbenkian+13+Porto">Ver o caminho</a>
+      <a href="tel:+351967420675">967 420 675</a>
+      <a href="mailto:wass.44.pt@gmail.com">wass.44.pt@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span class="logo">WASS</span><a href="https://www.instagram.com/wass.pt/">Instagram</a><a href="https://www.facebook.com/wass.portugal/">Facebook</a><a href="https://www.livroreclamacoes.pt/">Livro de Reclamações</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
